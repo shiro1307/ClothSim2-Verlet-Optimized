@@ -1,5 +1,25 @@
-<canvas id="game" width="500" height="400"></canvas>
-<pre id="stats"></pre>
+<style>
+    body {
+        margin: 0;
+        padding: 20px;
+        font-family: monospace;
+    }
+    #container {
+        display: flex;
+        gap: 20px;
+        align-items: flex-start;
+    }
+    #stats {
+        padding: 10px;
+        white-space: pre;
+        margin: 0;
+        flex-shrink: 0;
+    }
+</style>
+<div id="container">
+    <canvas id="game" width="500" height="400"></canvas>
+    <pre id="stats"></pre>
+</div>
 
 <script src="toolScript.js"></script>
 <script src="dataScript.js"></script>
