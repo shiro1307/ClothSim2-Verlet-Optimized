@@ -2,6 +2,8 @@
 
 A real-time cloth physics simulation engine built with JavaScript and Verlet integration. Features dynamic mesh cutting, constraint solving, and comprehensive performance benchmarking.
 
+![2026-04-02 15-50-11 (online-video-cutter com)](https://github.com/user-attachments/assets/db035d9c-cc05-4f8b-a781-d9dbc72daef0)
+
 ## Features
 
 - Real-time Verlet physics integration with constraint solving
